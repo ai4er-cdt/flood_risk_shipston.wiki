@@ -16,7 +16,7 @@
 * LiDAR (topography): https://environment.data.gov.uk/DefraDataDownload/?Mode=survey
 * Historic rainfall: https://www.metoffice.gov.uk/research/climate/maps-and-data/historic-station-data (nearest is Oxford, maybe there is a better source?)
 * Soil moisture: UK - https://cosmos.ceh.ac.uk/data ; worldwide - https://cds.climate.copernicus.eu/cdsapp#!/dataset/satellite-soil-moisture?tab=overview
-
+* Hydrometric Data: https://www.arcgis.com/home/webmap/viewer.html?useExisting=1&layers=4b071d4cd2f2465ab5f6c70137e72e14
 
 ### Resources
 * Google Earth Engine: https://earthengine.google.com/
